@@ -9,7 +9,7 @@ dg-publish: true
 If an enemy has 10 stacks of a combined Status Effect, inflicting the same Status Effect again has a 100% chance to inflict one of the base Status Effects it is composed of.
 
 > [!TIP] Tip
-> Should be used with weapons that have a high Status Chance in combination with [[Galvanized Aptitude]] and [[Galvanized Savvy]]. High fire rate is desired but not necessary if the weapon can apply many stacks as in a short amount of time due to having over 100% Status Chance.
+> Should be used with weapons that have a high Status Chance and Fire Rate in combination with [[Galvanized Aptitude]] and [[Galvanized Savvy]]. High fire rate is desired but not necessary if the weapon can apply many stacks as in a short amount of time due to having over 100% Status Chance. **However**, [[Primary Deadhead]] / [[Secondary Deadhead]] is better for weapons that already deal high amounts of damage.
 
 To break down how this Arcane works, here's an example.
 
