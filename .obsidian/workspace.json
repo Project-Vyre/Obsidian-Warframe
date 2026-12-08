@@ -73,127 +73,21 @@
             }
           },
           {
-            "id": "71ee215aea3b948e",
+            "id": "dcce922363b57f13",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Roots/Incarnon Genesis.md",
+                "file": "Warframes/Revenant.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Incarnon Genesis"
-            }
-          },
-          {
-            "id": "f2304e0fa019073a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Weapons/Incarnon/Incarnon Genesis/Primary/Vectis Incarnon Genesis.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Vectis Incarnon Genesis"
-            }
-          },
-          {
-            "id": "159dd5ef59b11c6e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Documents/Riven Priority Weapons.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Riven Priority Weapons"
-            }
-          },
-          {
-            "id": "dab4aaf9dda11a48",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Arcanes/Primary Weapon Arcanes/Primary Debilitate.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Primary Debilitate"
+              "title": "Revenant"
             }
           }
         ],
-        "currentTab": 7
-      },
-      {
-        "id": "84b97c1f71813e9d",
-        "type": "tabs",
-        "dimension": 55.305867665418226,
-        "children": [
-          {
-            "id": "40e86ddde0a2b186",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Warframes/Nidus.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Nidus"
-            }
-          },
-          {
-            "id": "64fa78784f98ed58",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Documents/Tier Lists/Text Warframe Tier Lists/Incarnon Genesis Tier List.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Incarnon Genesis Tier List"
-            }
-          },
-          {
-            "id": "e47d9b64d47fbd78",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Documents/Riven Priority Weapons.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Riven Priority Weapons"
-            }
-          },
-          {
-            "id": "6b02905ea8fbe7e5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Warframes/Nova.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Nova"
-            }
-          }
-        ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -377,25 +271,37 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "digitalgarden:Digital Garden Publication Center": false
+      "bases:Create new base": false
     }
   },
-  "active": "e47d9b64d47fbd78",
+  "active": "dcce922363b57f13",
   "lastOpenFiles": [
-    "Weapons/Incarnon/Incarnon Genesis/Primary/Vectis Incarnon Genesis.md",
-    "Arcanes/Primary Weapon Arcanes/Primary Debilitate.md",
-    "Documents/Riven Attribute Ranges.md",
-    "Home.md",
-    "Roots/Incarnon Genesis.md",
-    "Arcanes/Primary Weapon Arcanes/Primary Deadhead.md",
-    "Documents/Riven Priority Weapons.md",
-    "Documents/Priority Spliced Traits.md",
-    "Weapons/Incarnon/Incarnon Genesis/Secondary/Vasto Incarnon Genesis.md",
-    "Documents/Tier Lists/Text Warframe Tier Lists/Incarnon Genesis Tier List.md",
-    "Documents/Tier Lists/Text Warframe Tier Lists/Solo Survivalists.md",
-    "Weapons/Requiem/Coda/Primary/Coda Sporothrix.md",
-    "Documents/Addressing Mod Drain.md",
+    "Warframes/Yareli.md",
+    "Warframes/Xaku.md",
+    "Warframes/Voruna.md",
+    "Warframes/Uriel.md",
+    "Warframes/Trinity.md",
+    "Warframes/Titania.md",
+    "Warframes/Equinox.md",
+    "Warframes/Chroma.md",
+    "Warframes/Citrine.md",
+    "Warframes/Cyte-09.md",
+    "Warframes/Dagath.md",
+    "Warframes/Ash.md",
+    "Warframes/Banshee.md",
+    "Weapons/Incarnon/Incarnon Genesis/Secondary/Sicarus Incarnon Genesis.md",
+    "Roots/Mods.md",
+    "Roots/Branches/Foundation Mods.md",
+    "Mods/Warframe/Adaptation.md",
+    "Weapons/Incarnon/Incarnon Genesis/Primary/Sybaris Incarnon Genesis.md",
+    "Weapons/Incarnon/Incarnon Genesis/Secondary/Lex Incarnon Genesis.md",
+    "Weapons/Incarnon/Incarnon Genesis/Secondary/Lato Incarnon Genesis.md",
+    "Weapons/Incarnon/Incarnon Genesis/Secondary/Kunai Incarnon Genesis.md",
+    "Weapons/Incarnon/Incarnon Genesis/Secondary/Gammacor Incarnon Genesis.md",
+    "Weapons/Incarnon/Incarnon Genesis/Secondary/Furis Incarnon Genesis.md",
+    "Weapons/Incarnon/Incarnon Genesis/Secondary/Dual Toxocyst Incarnon Genesis.md",
+    "Weapons/Incarnon/Incarnon Genesis/Secondary/Despair Incarnon Genesis.md",
+    "Mods/Secondary/Primed/Primed Pistol Ammo Mutation.md",
     "Documents/Mod Card Components.canvas",
     "Roots/Tier Lists.md",
     "Weapons/Incarnon/Incarnon Genesis/Melee/Destreza Incarnon Genesis.md",
