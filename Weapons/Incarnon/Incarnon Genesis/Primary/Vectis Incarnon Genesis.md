@@ -13,6 +13,19 @@ dg-publish: true
 ---
 # Vectis Prime Builds
 
+> [!example]- Recommended Vectis Riven Layout(s)
+> Recommended Riven layouts include:
+> 
+> # Viral
+> 
+> - +Viral
+> - +Critical Damage
+> - +Critical Chance
+> - -Fire Rate
+> 
+> Again, [[Semi-Rifle Cannonade]] locks the Rate of Fire so the Negative RoF trait on the Riven is entirely mitigated. I *originally* thought the negative Ammo Maximum reducing the reserves to 42 bullets would be harmless, but in further testing after using the primary form of Vectis Prime I have found myself running out of ammo.
+
+
 ## Incarnon Evolutions
 
 > [!NOTE]
@@ -47,9 +60,16 @@ Critical Parallel (2) is preferred as it's reliably active over you having to he
 
 +25% Headshot Damage
 
-## Viral Debilitate
+
+> [!INFO] Deadhead or Debilitate?
+> The reality is that Vectis Prime does so much damage that it doesn't really need to use Debilitate. The only use case scenario would be to cause a build with a Viral / Corrosive Spliced Riven to deal more unique status effects to build into [[Galvanized Aptitude]]. Otherwise, [[Primary Deadhead]] should be used.
+
+
+## Viral Heat
+
 Current build is as follows from top left on the 1st row to bottom right on the 2nd row.
-- Arcane: [[Primary Debilitate]]
+
+- Arcane: [[Primary Deadhead]] / [[Primary Debilitate]]
 - Exilus: [[Vile Precision]]
 
 | [[Rime Rounds]]         | [[Malignant Force]] | [[Galvanized Chamber]]   | [[Vital Sense]]    |

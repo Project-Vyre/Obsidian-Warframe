@@ -6,6 +6,7 @@
       {
         "id": "28e59d43f007dda0",
         "type": "tabs",
+        "dimension": 44.694132334581774,
         "children": [
           {
             "id": "4ca7880c8658f3f0",
@@ -120,7 +121,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Cascadia",
+                "query": "vect",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -165,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Weapons/Incarnon/Incarnon Genesis/Primary/Vectis Incarnon Genesis.md",
+                "file": "Roots/Tier Lists.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -249,7 +250,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Weapons/Incarnon/Incarnon Genesis/Primary/Vectis Incarnon Genesis.md"
+                "file": "Roots/Tier Lists.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -302,6 +303,25 @@
     "Weapons/Incarnon/Incarnon Genesis/Secondary/Despair Incarnon Genesis.md",
     "Mods/Secondary/Primed/Primed Pistol Ammo Mutation.md",
     "Documents/Mod Card Components.canvas",
+    "Roots/Tier Lists.md",
+    "Weapons/Incarnon/Incarnon Genesis/Melee/Destreza Incarnon Genesis.md",
+    "Warframes/Nidus.md",
+    "Documents/Tier Lists/Text Warframe Tier Lists/Innate Incarnon Weapon Tier List.md",
+    "Documents/Tier Lists/Canvas Weapon Tier Lists/Innate Incarnon Weapon Tier List.canvas",
+    "Documents/Tier Lists/Canvas Weapon Tier Lists/Incarnon Genesis Tier List.canvas",
+    "Documents/Tier Lists/Canvas Weapon Tier Lists/Coda Weapon Tier List.canvas",
+    "Warframes/Uriel.md",
+    "Warframes/Atlas.md",
+    "Warframes/Citrine.md",
+    "Warframes/Cyte-09.md",
+    "Warframes/Chroma.md",
+    "Warframes/Caliban.md",
+    "Warframes/Baruuk.md",
+    "Warframes/Banshee.md",
+    "Warframes/Oberon.md",
+    "Mods/Warframe/Augments/Banshee",
+    "Mods/Warframe/Augments/Nidus",
+    "Mods/Warframe/Augments",
     "Roots/Branches/Variants",
     "Weapons/Prime/Secondary",
     "Weapons/Prime/Primary",
@@ -309,19 +329,13 @@
     "Weapons/Prime/Archgun",
     "Weapons/Standard/Archgun",
     "Weapons/Standard/Melee",
-    "Weapons/Standard/Secondary",
-    "Weapons/Standard/Primary",
-    "Templates",
     "Assets/naramon_pol.svg",
     "Assets/madurai_pol.svg",
     "Assets/vazarin_pol.svg",
-    "Documents/Tier Lists/Canvas Weapon Tier Lists/Incarnon Genesis Tier List.canvas",
     "Assets/Ack&BruntIncarnonGenesis.png",
     "Assets/AngstrumIncarnonGenesis.png",
     "Documents/Tier Lists/Canvas Weapon Tier Lists/Tenet Weapon Tier List.canvas",
     "Documents/Tier Lists/Canvas Weapon Tier Lists/Kuva Weapon Tier List.canvas",
-    "Documents/Tier Lists/Canvas Weapon Tier Lists/Innate Incarnon Weapon Tier List.canvas",
-    "Documents/Tier Lists/Canvas Weapon Tier Lists/Coda Weapon Tier List.canvas",
     "Assets/PrimedCryoRoundsMod.png",
     "Assets/Innodem.png",
     "Assets/Ruvox.png",

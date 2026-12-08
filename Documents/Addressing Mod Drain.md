@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 Can't fit a mod? You need to make use of the following items:
 
 - Forma / Omni Forma / Umbra Forma
